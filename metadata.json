@@ -1,0 +1,6 @@
+{
+  "name": "Kuiz Fizik KSSM Tingkatan 4 - Haba",
+  "description": "Kuiz interaktif 25 soalan bagi Fizik KSSM Tingkatan 4 Bab 4: Haba dengan pemasa 90 saat, power-up, rekod markah dan kesan bunyi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
